@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: composer validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          tools: composer:v2
+      - run: composer validate --strict --no-check-lock
+      - name: No Pro package in require
+        run: |
+          if jq -e '.require | keys[] | select(test("pro"; "i"))' composer.json; then
+            echo "Free suite must not require a Pro package"; exit 1
+          fi

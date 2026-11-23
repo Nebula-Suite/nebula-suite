@@ -1,0 +1,31 @@
+# Nebula Suite
+
+The Free Nebula packages in one install. This is a Composer metapackage: it holds no code, only requirements.
+
+## Install
+
+From your Magento root:
+
+```bash
+composer require nebula/suite
+bin/magento setup:upgrade
+bin/magento cache:clean
+```
+
+## What it installs
+
+| Package | What it is |
+|---|---|
+| `nebula/admin` (^1.4) | The Nebula admin theme and its modules |
+| `nebula/module-admin-skins` | Extra admin skins |
+| `nebula/magento2-nft-stack` | The NFT storefront theme, core, checkout and layout strip |
+| `nebula/magento2-cookie-consent` | The basic cookie consent |
+| `nebula/sample` | A sample shop with theme and content |
+
+## Pro
+
+`nebula/suite` never requires a Pro package. To add Pro, install `nebula/suite-pro` next to it.
+
+## Licence
+
+Free and open source under the dual [OSL 3.0](https://opensource.org/license/osl-3-0) and [AFL 3.0](https://opensource.org/license/afl-3-0) licenses. See [LICENSE.md](LICENSE.md).
