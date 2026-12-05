@@ -12,6 +12,6 @@
         "nebula/magento2-cookie-consent": "^1.0"
     },
     "suggest": {
-        "nebula/suite-pro": "Adds the Pro packages on top of the Free suite."
+        "nebula/pro": "Adds the Pro packages on top of the Free suite."
     }
 }

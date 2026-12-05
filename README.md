@@ -24,7 +24,7 @@ bin/magento cache:clean
 
 ## Pro
 
-`nebula/suite` never requires a Pro package. To add Pro, install `nebula/suite-pro` next to it.
+`nebula/suite` never requires a Pro package. To add Pro, install `nebula/pro` next to it.
 
 ## Licence
 
