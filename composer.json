@@ -1,6 +1,6 @@
 {
     "name": "nebula/suite",
-    "description": "The Nebula Free suite: admin theme, admin skins, NFT storefront stack, cookie consent and sample shop in one install.",
+    "description": "The Nebula Free suite: admin theme, admin skins, Nebula Storefront stack, cookie consent and sample shop in one install.",
     "type": "metapackage",
     "license": ["OSL-3.0", "AFL-3.0"],
     "keywords": ["magento2", "nebula", "metapackage"],

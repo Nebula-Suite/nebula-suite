@@ -18,7 +18,7 @@ bin/magento cache:clean
 |---|---|
 | `nebula/admin` (^1.4) | The Nebula admin theme and its modules |
 | `nebula/module-admin-skins` | Extra admin skins |
-| `nebula/magento2-nft-stack` | The NFT storefront theme, core, checkout and layout strip |
+| `nebula/magento2-nft-stack` | The Nebula Storefront (formerly NFT) theme, core, checkout and layout strip |
 | `nebula/magento2-cookie-consent` | The basic cookie consent |
 | `nebula/sample` | A sample shop with theme and content |
 
