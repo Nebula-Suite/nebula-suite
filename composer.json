@@ -7,7 +7,7 @@
     "require": {
         "nebula/admin": "^1.4",
         "nebula/module-admin-skins": "^1.0",
-        "nebula/magento2-nft-stack": "^1.0",
+        "nebula/magento2-storefront-stack": "^1.0",
         "nebula/sample": "^1.0",
         "nebula/magento2-cookie-consent": "^1.0"
     },
