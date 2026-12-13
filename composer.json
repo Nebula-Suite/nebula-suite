@@ -9,7 +9,8 @@
         "nebula/module-admin-skins": "^1.0",
         "nebula/magento2-storefront-stack": "^1.0",
         "nebula/sample": "^1.0",
-        "nebula/magento2-cookie-consent": "^1.0"
+        "nebula/magento2-cookie-consent": "^1.0",
+        "nebula/module-seo": "^1.0"
     },
     "suggest": {
         "nebula/pro": "Adds the Pro packages on top of the Free suite."
