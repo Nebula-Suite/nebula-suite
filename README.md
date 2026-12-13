@@ -21,6 +21,7 @@ bin/magento cache:clean
 | `nebula/magento2-storefront-stack` | The Nebula Storefront (formerly NFT) theme, core, checkout and layout strip |
 | `nebula/magento2-cookie-consent` | The basic cookie consent |
 | `nebula/sample` | A sample shop with theme and content |
+| `nebula/module-seo` | Search engine basics: canonical, robots, hreflang, JSON-LD, Open Graph and sitemap |
 
 ## Pro
 

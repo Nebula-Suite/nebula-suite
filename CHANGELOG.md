@@ -2,6 +2,10 @@
 
 All notable changes to this package are documented here. The format is based on Keep a Changelog, and this project adheres to Semantic Versioning.
 
+## [Unreleased]
+
+* Adds `nebula/module-seo` ^1.0 (canonical, robots, hreflang, JSON-LD, Open Graph and sitemap) to the Free suite.
+
 ## 1.0.0
 
 First release of the Nebula Free metapackage. `composer require nebula/suite` installs:
