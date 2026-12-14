@@ -1,6 +1,6 @@
 {
     "name": "nebula/suite",
-    "description": "The Nebula Free suite: admin theme, admin skins, Nebula Storefront stack, cookie consent and sample shop in one install.",
+    "description": "The Nebula Free suite: admin theme, admin skins, Nebula Storefront stack, cookie consent and SEO in one install, without demo data.",
     "type": "metapackage",
     "license": ["OSL-3.0", "AFL-3.0"],
     "keywords": ["magento2", "nebula", "metapackage"],
@@ -8,7 +8,6 @@
         "nebula/admin": "^1.4",
         "nebula/module-admin-skins": "^1.0",
         "nebula/magento2-storefront-stack": "^1.0",
-        "nebula/sample": "^1.0",
         "nebula/magento2-cookie-consent": "^1.0",
         "nebula/module-seo": "^1.0"
     },

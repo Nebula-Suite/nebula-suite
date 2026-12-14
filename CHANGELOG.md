@@ -4,6 +4,9 @@ All notable changes to this package are documented here. The format is based on 
 
 ## [Unreleased]
 
+## 1.2.0
+
+* Removes `nebula/sample` from the suite. A live shop must not seed demo data on `setup:upgrade`. The sample moves to `nebula/tryout`.
 * Adds `nebula/module-seo` ^1.0 (canonical, robots, hreflang, JSON-LD, Open Graph and sitemap) to the Free suite.
 
 ## 1.0.0
