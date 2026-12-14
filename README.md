@@ -20,8 +20,9 @@ bin/magento cache:clean
 | `nebula/module-admin-skins` | Extra admin skins |
 | `nebula/magento2-storefront-stack` | The Nebula Storefront (formerly NFT) theme, core, checkout and layout strip |
 | `nebula/magento2-cookie-consent` | The basic cookie consent |
-| `nebula/sample` | A sample shop with theme and content |
 | `nebula/module-seo` | Search engine basics: canonical, robots, hreflang, JSON-LD, Open Graph and sitemap |
+
+The suite seeds no demo data, so it is safe for a live shop. To try Nebula with a sample catalogue on a throwaway shop, install `nebula/tryout` instead.
 
 ## Pro
 
